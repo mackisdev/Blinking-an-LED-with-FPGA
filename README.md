@@ -11,8 +11,8 @@ How it works
 The board's clock ticks 100 million times per second. The design counts to 50 million (half a second), flips the LED, and starts over.
 
 Wiring
-LED long leg → JB4 (pin B16)
-LED short leg → JB GND
+LED long leg to JB4 (pin B16)
+LED short leg to JB GND
 Files
 flashingLed.v: the Verilog
 basys3.xdc: pin constraints
